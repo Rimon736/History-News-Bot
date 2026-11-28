@@ -1,13 +1,5 @@
 [
     {
-        "timestamp": 1788116478.021178,
-        "topic": "Founding of Yale College"
-    },
-    {
-        "timestamp": 1788128433.4838815,
-        "topic": "Eads Bridge Inauguration"
-    },
-    {
         "timestamp": 1788145984.9600055,
         "topic": "Alexandria Library Founding"
     },
@@ -1510,5 +1502,9 @@
     {
         "timestamp": 1795883714.2462301,
         "topic": "Ancient Iron Production"
+    },
+    {
+        "timestamp": 1795907813.0893924,
+        "topic": "United Nations Founded"
     }
 ]
