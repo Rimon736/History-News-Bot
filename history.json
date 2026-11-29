@@ -1,9 +1,5 @@
 [
     {
-        "timestamp": 1788145984.9600055,
-        "topic": "Alexandria Library Founding"
-    },
-    {
         "timestamp": 1788171976.2127712,
         "topic": "Oldest American City Confirmed"
     },
@@ -1506,5 +1502,9 @@
     {
         "timestamp": 1795907813.0893924,
         "topic": "United Nations Founded"
+    },
+    {
+        "timestamp": 1795929535.0457404,
+        "topic": "Antikythera Mechanism Discovered"
     }
 ]
