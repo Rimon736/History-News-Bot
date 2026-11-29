@@ -1,9 +1,5 @@
 [
     {
-        "timestamp": 1788171976.2127712,
-        "topic": "Oldest American City Confirmed"
-    },
-    {
         "timestamp": 1788201636.441607,
         "topic": "Ottoman Moh\u00e1cs Victory"
     },
@@ -1506,5 +1502,9 @@
     {
         "timestamp": 1795929535.0457404,
         "topic": "Antikythera Mechanism Discovered"
+    },
+    {
+        "timestamp": 1795964243.5220861,
+        "topic": "Kepler's Third Law"
     }
 ]
