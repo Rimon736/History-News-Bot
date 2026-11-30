@@ -1,13 +1,5 @@
 [
     {
-        "timestamp": 1788253655.7193427,
-        "topic": "Aksumite Kingdom Founded"
-    },
-    {
-        "timestamp": 1788273006.9431882,
-        "topic": "Ashoka's Edicts Issued"
-    },
-    {
         "timestamp": 1788289835.8297324,
         "topic": "World War I Armistice"
     },
@@ -1502,5 +1494,9 @@
     {
         "timestamp": 1796018022.5781088,
         "topic": "First Modern Atlas Published"
+    },
+    {
+        "timestamp": 1796062304.8609502,
+        "topic": "Khmer Capital Abandoned"
     }
 ]
