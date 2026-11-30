@@ -1,13 +1,5 @@
 [
     {
-        "timestamp": 1788219308.6361916,
-        "topic": "Buddhist Sangha Founding"
-    },
-    {
-        "timestamp": 1788232687.174119,
-        "topic": "Lipit-Ishtar Law Code"
-    },
-    {
         "timestamp": 1788253655.7193427,
         "topic": "Aksumite Kingdom Founded"
     },
@@ -1506,5 +1498,9 @@
     {
         "timestamp": 1795991223.1668346,
         "topic": "U.S. Capital Relocated"
+    },
+    {
+        "timestamp": 1796018022.5781088,
+        "topic": "First Modern Atlas Published"
     }
 ]
