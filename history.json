@@ -1,21 +1,5 @@
 [
     {
-        "timestamp": 1788289835.8297324,
-        "topic": "World War I Armistice"
-    },
-    {
-        "timestamp": 1788301260.284977,
-        "topic": "First Sunspot Observation"
-    },
-    {
-        "timestamp": 1788316523.9121203,
-        "topic": "Proton Identified"
-    },
-    {
-        "timestamp": 1788337224.5456836,
-        "topic": "Epic of Gilgamesh Unearthed"
-    },
-    {
         "timestamp": 1788357790.1418128,
         "topic": "Vatican Obelisk Relocated"
     },
@@ -1498,5 +1482,9 @@
     {
         "timestamp": 1796062304.8609502,
         "topic": "Khmer Capital Abandoned"
+    },
+    {
+        "timestamp": 1796116393.6048553,
+        "topic": "Battle of Plataea"
     }
 ]
