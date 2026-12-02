@@ -1,21 +1,5 @@
 [
     {
-        "timestamp": 1788357790.1418128,
-        "topic": "Vatican Obelisk Relocated"
-    },
-    {
-        "timestamp": 1788376260.5734544,
-        "topic": "St. Bartholomew's Day Massacre"
-    },
-    {
-        "timestamp": 1788387513.1160245,
-        "topic": "Cuban Missile Crisis"
-    },
-    {
-        "timestamp": 1788403320.8247852,
-        "topic": "Sargon Unifies Mesopotamia"
-    },
-    {
         "timestamp": 1788424201.341208,
         "topic": "Modern Olympic Games"
     },
@@ -1486,5 +1470,9 @@
     {
         "timestamp": 1796116393.6048553,
         "topic": "Battle of Plataea"
+    },
+    {
+        "timestamp": 1796196611.4572358,
+        "topic": "Assassination of Julius Caesar"
     }
 ]
