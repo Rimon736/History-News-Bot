@@ -1,29 +1,5 @@
 [
     {
-        "timestamp": 1788424201.341208,
-        "topic": "Modern Olympic Games"
-    },
-    {
-        "timestamp": 1788444287.955882,
-        "topic": "First Dinosaur Fossil"
-    },
-    {
-        "timestamp": 1788462219.9767168,
-        "topic": "Library of Ashurbanipal"
-    },
-    {
-        "timestamp": 1788473508.1976352,
-        "topic": "Lewis & Clark Expedition"
-    },
-    {
-        "timestamp": 1788489546.1415415,
-        "topic": "Roman Empire Census"
-    },
-    {
-        "timestamp": 1788510345.7291422,
-        "topic": "Archimedes' Tragic Death"
-    },
-    {
         "timestamp": 1788530251.2668192,
         "topic": "Battle of Bunker Hill"
     },
@@ -1474,5 +1450,9 @@
     {
         "timestamp": 1796196611.4572358,
         "topic": "Assassination of Julius Caesar"
+    },
+    {
+        "timestamp": 1796291099.7664316,
+        "topic": "Assassination of Archduke Franz Ferdinand"
     }
 ]
