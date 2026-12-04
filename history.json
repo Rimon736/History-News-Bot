@@ -1,13 +1,5 @@
 [
     {
-        "timestamp": 1788608958.5110183,
-        "topic": "First Artificial Heart"
-    },
-    {
-        "timestamp": 1788618493.8512096,
-        "topic": "Tennis Court Oath"
-    },
-    {
         "timestamp": 1788630782.653128,
         "topic": "Battle of Stalingrad"
     },
@@ -1438,5 +1430,9 @@
     {
         "timestamp": 1796367825.5824835,
         "topic": "Assassination of Julius Caesar"
+    },
+    {
+        "timestamp": 1796402248.2475815,
+        "topic": "Assassination of Archduke Franz Ferdinand"
     }
 ]
