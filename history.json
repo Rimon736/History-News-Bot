@@ -1,25 +1,5 @@
 [
     {
-        "timestamp": 1788530251.2668192,
-        "topic": "Battle of Bunker Hill"
-    },
-    {
-        "timestamp": 1788542682.1864848,
-        "topic": "Manhattan Island Purchase"
-    },
-    {
-        "timestamp": 1788552735.8532255,
-        "topic": "Mycale Naval Battle"
-    },
-    {
-        "timestamp": 1788565206.5709147,
-        "topic": "Scopes Trial Verdict"
-    },
-    {
-        "timestamp": 1788576024.395451,
-        "topic": "First Buddhist Council"
-    },
-    {
         "timestamp": 1788608958.5110183,
         "topic": "First Artificial Heart"
     },
@@ -1454,5 +1434,9 @@
     {
         "timestamp": 1796291099.7664316,
         "topic": "Assassination of Archduke Franz Ferdinand"
+    },
+    {
+        "timestamp": 1796367825.5824835,
+        "topic": "Assassination of Julius Caesar"
     }
 ]
