@@ -1,13 +1,5 @@
 [
     {
-        "timestamp": 1788662257.4455526,
-        "topic": "Roman Forum Dedication"
-    },
-    {
-        "timestamp": 1788682753.4385831,
-        "topic": "Battle of Ain Jalut"
-    },
-    {
         "timestamp": 1788700916.385291,
         "topic": "Papacy Relocates Avignon"
     },
@@ -1425,6 +1417,10 @@
     },
     {
         "timestamp": 1796430808.8143218,
+        "topic": "Assassination of Henry IV"
+    },
+    {
+        "timestamp": 1796465129.6288896,
         "topic": "Assassination of Henry IV"
     }
 ]
