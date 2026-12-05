@@ -1,13 +1,5 @@
 [
     {
-        "timestamp": 1788700916.385291,
-        "topic": "Papacy Relocates Avignon"
-    },
-    {
-        "timestamp": 1788712879.3019552,
-        "topic": "Battle of Hattin"
-    },
-    {
         "timestamp": 1788725077.2661467,
         "topic": "Boxer Rebellion Siege"
     },
@@ -1421,6 +1413,10 @@
     },
     {
         "timestamp": 1796465129.6288896,
+        "topic": "Assassination of Henry IV"
+    },
+    {
+        "timestamp": 1796500132.8057938,
         "topic": "Assassination of Henry IV"
     }
 ]
