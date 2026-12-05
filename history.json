@@ -1,17 +1,5 @@
 [
     {
-        "timestamp": 1788630782.653128,
-        "topic": "Battle of Stalingrad"
-    },
-    {
-        "timestamp": 1788637962.7558472,
-        "topic": "Halley's Comet Sighting"
-    },
-    {
-        "timestamp": 1788645160.9368842,
-        "topic": "Flavian Amphitheater Inauguration"
-    },
-    {
         "timestamp": 1788662257.4455526,
         "topic": "Roman Forum Dedication"
     },
@@ -1434,5 +1422,9 @@
     {
         "timestamp": 1796402248.2475815,
         "topic": "Assassination of Archduke Franz Ferdinand"
+    },
+    {
+        "timestamp": 1796430808.8143218,
+        "topic": "Assassination of Henry IV"
     }
 ]
