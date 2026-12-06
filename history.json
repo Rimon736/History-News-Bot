@@ -1,13 +1,5 @@
 [
     {
-        "timestamp": 1788748593.0719054,
-        "topic": "Marib Dam Collapse"
-    },
-    {
-        "timestamp": 1788771156.1153882,
-        "topic": "Mughal Empire Founded"
-    },
-    {
         "timestamp": 1788794899.3798227,
         "topic": "Hindenburg Disaster"
     },
@@ -1409,6 +1401,10 @@
     },
     {
         "timestamp": 1796520387.1920953,
+        "topic": "Assassination of Henry IV"
+    },
+    {
+        "timestamp": 1796550553.0364754,
         "topic": "Assassination of Henry IV"
     }
 ]
