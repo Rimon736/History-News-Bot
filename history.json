@@ -1,17 +1,5 @@
 [
     {
-        "timestamp": 1788725077.2661467,
-        "topic": "Boxer Rebellion Siege"
-    },
-    {
-        "timestamp": 1788731740.029044,
-        "topic": "Althing Established Iceland"
-    },
-    {
-        "timestamp": 1788737184.9001684,
-        "topic": "Battle of Austerlitz"
-    },
-    {
         "timestamp": 1788748593.0719054,
         "topic": "Marib Dam Collapse"
     },
@@ -1417,6 +1405,10 @@
     },
     {
         "timestamp": 1796500132.8057938,
+        "topic": "Assassination of Henry IV"
+    },
+    {
+        "timestamp": 1796520387.1920953,
         "topic": "Assassination of Henry IV"
     }
 ]
