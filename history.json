@@ -1,13 +1,5 @@
 [
     {
-        "timestamp": 1788835707.7115047,
-        "topic": "Linnaean Taxonomy Published"
-    },
-    {
-        "timestamp": 1788856331.2121072,
-        "topic": "Thales' Eclipse Prediction"
-    },
-    {
         "timestamp": 1788876336.9030068,
         "topic": "Tunguska Event Impact"
     },
@@ -1405,6 +1397,10 @@
     },
     {
         "timestamp": 1796607690.1681447,
+        "topic": "Assassination of Henry IV"
+    },
+    {
+        "timestamp": 1796640895.04017,
         "topic": "Assassination of Henry IV"
     }
 ]
