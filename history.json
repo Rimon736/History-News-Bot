@@ -1,13 +1,5 @@
 [
     {
-        "timestamp": 1788922090.6113274,
-        "topic": "Founding of Babylon"
-    },
-    {
-        "timestamp": 1788942873.3341417,
-        "topic": "Battle of Varna"
-    },
-    {
         "timestamp": 1788962838.0444365,
         "topic": "Naval Battle Navarino"
     },
@@ -1393,6 +1385,10 @@
     },
     {
         "timestamp": 1796692173.2107732,
+        "topic": "Assassination of Henry IV"
+    },
+    {
+        "timestamp": 1796733937.8837965,
         "topic": "Assassination of Henry IV"
     }
 ]
