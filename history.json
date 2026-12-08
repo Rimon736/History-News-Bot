@@ -1,17 +1,5 @@
 [
     {
-        "timestamp": 1788876336.9030068,
-        "topic": "Tunguska Event Impact"
-    },
-    {
-        "timestamp": 1788894833.0370054,
-        "topic": "North Korea Invasion"
-    },
-    {
-        "timestamp": 1788905973.3389707,
-        "topic": "Rasputin Assassination"
-    },
-    {
         "timestamp": 1788922090.6113274,
         "topic": "Founding of Babylon"
     },
@@ -1401,6 +1389,10 @@
     },
     {
         "timestamp": 1796640895.04017,
+        "topic": "Assassination of Henry IV"
+    },
+    {
+        "timestamp": 1796692173.2107732,
         "topic": "Assassination of Henry IV"
     }
 ]
