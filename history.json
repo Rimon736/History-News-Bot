@@ -1,13 +1,5 @@
 [
     {
-        "timestamp": 1789008579.4075866,
-        "topic": "Balboa Sights Pacific"
-    },
-    {
-        "timestamp": 1789029402.3770065,
-        "topic": "Great European Famine"
-    },
-    {
         "timestamp": 1789066522.3615322,
         "topic": "Sepoy Mutiny Erupts"
     },
@@ -1381,6 +1373,10 @@
     },
     {
         "timestamp": 1796776248.2109253,
+        "topic": "Assassination of Henry IV"
+    },
+    {
+        "timestamp": 1796825349.0606072,
         "topic": "Assassination of Henry IV"
     }
 ]
