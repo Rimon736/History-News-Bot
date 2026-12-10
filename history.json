@@ -1,17 +1,5 @@
 [
     {
-        "timestamp": 1789066522.3615322,
-        "topic": "Sepoy Mutiny Erupts"
-    },
-    {
-        "timestamp": 1789078448.1517763,
-        "topic": "Bank of England Founded"
-    },
-    {
-        "timestamp": 1789094577.9517953,
-        "topic": "Leaning Tower Groundbreaking"
-    },
-    {
         "timestamp": 1789115454.6811357,
         "topic": "Founding Knights Templar"
     },
@@ -1378,5 +1366,9 @@
     {
         "timestamp": 1796825349.0606072,
         "topic": "Assassination of Henry IV"
+    },
+    {
+        "timestamp": 1796882626.4392297,
+        "topic": "Assassination of Archduke Franz Ferdinand"
     }
 ]
