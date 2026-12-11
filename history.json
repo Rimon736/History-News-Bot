@@ -1,17 +1,5 @@
 [
     {
-        "timestamp": 1789181517.6656783,
-        "topic": "Battle of Aegospotami"
-    },
-    {
-        "timestamp": 1789201182.1227064,
-        "topic": "House of Wisdom Founding"
-    },
-    {
-        "timestamp": 1789219173.052082,
-        "topic": "Diogenes' Honest Man"
-    },
-    {
         "timestamp": 1789243613.0948255,
         "topic": "Babylonian Talmud Completed"
     },
@@ -1354,5 +1342,9 @@
     {
         "timestamp": 1796950860.3086932,
         "topic": "The Great Frost Fair"
+    },
+    {
+        "timestamp": 1797010376.6794903,
+        "topic": "Assassination of Henry IV"
     }
 ]
