@@ -1,17 +1,5 @@
 [
     {
-        "timestamp": 1789243613.0948255,
-        "topic": "Babylonian Talmud Completed"
-    },
-    {
-        "timestamp": 1789256454.26524,
-        "topic": "First Circus Maximus Race"
-    },
-    {
-        "timestamp": 1789267841.790383,
-        "topic": "Dien Bien Phu Falls"
-    },
-    {
         "timestamp": 1789308149.0166125,
         "topic": "Alexander Visits Siwa Oracle"
     },
@@ -1345,6 +1333,10 @@
     },
     {
         "timestamp": 1797010376.6794903,
+        "topic": "Assassination of Henry IV"
+    },
+    {
+        "timestamp": 1797066389.6360133,
         "topic": "Assassination of Henry IV"
     }
 ]
