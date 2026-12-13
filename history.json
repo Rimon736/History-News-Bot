@@ -1,17 +1,5 @@
 [
     {
-        "timestamp": 1789308149.0166125,
-        "topic": "Alexander Visits Siwa Oracle"
-    },
-    {
-        "timestamp": 1789324226.721288,
-        "topic": "Beethoven's Ninth Premiere"
-    },
-    {
-        "timestamp": 1789337055.6045687,
-        "topic": "Alhambra Palace Completion"
-    },
-    {
         "timestamp": 1789355094.6028807,
         "topic": "Death of Emperor Augustus"
     },
@@ -1337,6 +1325,10 @@
     },
     {
         "timestamp": 1797066389.6360133,
+        "topic": "Assassination of Henry IV"
+    },
+    {
+        "timestamp": 1797126334.9587276,
         "topic": "Assassination of Henry IV"
     }
 ]
