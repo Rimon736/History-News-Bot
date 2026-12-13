@@ -1,13 +1,5 @@
 [
     {
-        "timestamp": 1789355094.6028807,
-        "topic": "Death of Emperor Augustus"
-    },
-    {
-        "timestamp": 1789378239.732709,
-        "topic": "Edict of Caracalla Issued"
-    },
-    {
         "timestamp": 1789402085.806693,
         "topic": "Vesuvius Eruption Devastates Pompeii"
     },
@@ -1329,6 +1321,10 @@
     },
     {
         "timestamp": 1797126334.9587276,
+        "topic": "Assassination of Henry IV"
+    },
+    {
+        "timestamp": 1797175551.6791396,
         "topic": "Assassination of Henry IV"
     }
 ]
