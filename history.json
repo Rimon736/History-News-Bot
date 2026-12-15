@@ -1,29 +1,5 @@
 [
     {
-        "timestamp": 1789456041.351075,
-        "topic": "Fall of Berlin Wall"
-    },
-    {
-        "timestamp": 1789477572.3484554,
-        "topic": "Penicillin's Discovery Announced"
-    },
-    {
-        "timestamp": 1789495007.822433,
-        "topic": "Qin Dynasty Censorship"
-    },
-    {
-        "timestamp": 1789505299.5323622,
-        "topic": "First Circumnavigation Completed"
-    },
-    {
-        "timestamp": 1789516555.5993514,
-        "topic": "Caesar Assassinated Rome"
-    },
-    {
-        "timestamp": 1789527860.4409962,
-        "topic": "First Powered Flight"
-    },
-    {
         "timestamp": 1789549333.4323766,
         "topic": "Alexandria Serapeum Inaugurated"
     },
@@ -1318,5 +1294,9 @@
     {
         "timestamp": 1797228120.4737296,
         "topic": "Assassination of Henry IV"
+    },
+    {
+        "timestamp": 1797308612.4642413,
+        "topic": "Assassination of Philip II"
     }
 ]
