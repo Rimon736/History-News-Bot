@@ -1,13 +1,5 @@
 [
     {
-        "timestamp": 1789614437.8811975,
-        "topic": "Fall of Constantinople"
-    },
-    {
-        "timestamp": 1789636096.875535,
-        "topic": "First Moon Landing"
-    },
-    {
         "timestamp": 1789655824.9497037,
         "topic": "Suez Canal Inauguration"
     },
@@ -1286,5 +1278,9 @@
     {
         "timestamp": 1797385870.569479,
         "topic": "Assassination of Rasputin"
+    },
+    {
+        "timestamp": 1797426420.2732806,
+        "topic": "Assassination of William McKinley"
     }
 ]
