@@ -1,13 +1,5 @@
 [
     {
-        "timestamp": 1789655824.9497037,
-        "topic": "Suez Canal Inauguration"
-    },
-    {
-        "timestamp": 1789673896.4029968,
-        "topic": "Magellan's Fleet Departs"
-    },
-    {
         "timestamp": 1789684659.395269,
         "topic": "Byzantine Iconoclasm Begins"
     },
@@ -1282,5 +1274,9 @@
     {
         "timestamp": 1797426420.2732806,
         "topic": "Assassination of William McKinley"
+    },
+    {
+        "timestamp": 1797458447.1233943,
+        "topic": "Assassination of Caesar"
     }
 ]
