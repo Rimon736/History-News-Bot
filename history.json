@@ -1,13 +1,5 @@
 [
     {
-        "timestamp": 1789684659.395269,
-        "topic": "Byzantine Iconoclasm Begins"
-    },
-    {
-        "timestamp": 1789700095.7208965,
-        "topic": "Archimedes' Buoyancy Discovery"
-    },
-    {
         "timestamp": 1789720992.125425,
         "topic": "RMS Titanic Sinking"
     },
@@ -1278,5 +1270,9 @@
     {
         "timestamp": 1797458447.1233943,
         "topic": "Assassination of Caesar"
+    },
+    {
+        "timestamp": 1797481668.7152817,
+        "topic": "Assassination of Philip II"
     }
 ]
