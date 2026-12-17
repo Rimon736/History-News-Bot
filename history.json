@@ -1,13 +1,5 @@
 [
     {
-        "timestamp": 1789757419.3034065,
-        "topic": "Krakatoa Cataclysmic Eruption"
-    },
-    {
-        "timestamp": 1789769591.6609073,
-        "topic": "Archduke Assassinated Sarajevo"
-    },
-    {
         "timestamp": 1789786432.3743525,
         "topic": "Battle of Waterloo"
     },
@@ -1274,5 +1266,9 @@
     {
         "timestamp": 1797533311.5860465,
         "topic": "Hindenburg Airship Disaster"
+    },
+    {
+        "timestamp": 1797549531.748002,
+        "topic": "Pompeii Volcanic Eruption"
     }
 ]
