@@ -1,13 +1,5 @@
 [
     {
-        "timestamp": 1789825192.4138436,
-        "topic": "Naval Battle Actium"
-    },
-    {
-        "timestamp": 1789837161.8994567,
-        "topic": "DNA Structure Unveiled"
-    },
-    {
         "timestamp": 1789847875.694981,
         "topic": "Luther's 95 Theses Posted"
     },
@@ -1270,5 +1262,9 @@
     {
         "timestamp": 1797588993.9638941,
         "topic": "The Titanic Sinking"
+    },
+    {
+        "timestamp": 1797614321.8145084,
+        "topic": "Assassination of Swedish King"
     }
 ]
