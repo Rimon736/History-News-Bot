@@ -1,9 +1,5 @@
 [
     {
-        "timestamp": 1789806568.4422927,
-        "topic": "Columbus Reaches Americas"
-    },
-    {
         "timestamp": 1789825192.4138436,
         "topic": "Naval Battle Actium"
     },
@@ -1270,5 +1266,9 @@
     {
         "timestamp": 1797565530.9998257,
         "topic": "Assassination of Patrice Lumumba"
+    },
+    {
+        "timestamp": 1797588993.9638941,
+        "topic": "The Titanic Sinking"
     }
 ]
