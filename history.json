@@ -1,9 +1,5 @@
 [
     {
-        "timestamp": 1789847875.694981,
-        "topic": "Luther's 95 Theses Posted"
-    },
-    {
         "timestamp": 1789855924.4722385,
         "topic": "Hammurabi's Code Enacted"
     },
@@ -1265,6 +1261,10 @@
     },
     {
         "timestamp": 1797614321.8145084,
+        "topic": "Assassination of Swedish King"
+    },
+    {
+        "timestamp": 1797629494.3453405,
         "topic": "Assassination of Swedish King"
     }
 ]
