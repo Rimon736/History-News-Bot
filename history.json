@@ -1,9 +1,5 @@
 [
     {
-        "timestamp": 1789873522.0718763,
-        "topic": "Minoan Thera Eruption"
-    },
-    {
         "timestamp": 1789894841.987685,
         "topic": "Battle of Kawanakajima"
     },
@@ -1266,5 +1262,9 @@
     {
         "timestamp": 1797641990.7570329,
         "topic": "Assassination of Mahatma Gandhi"
+    },
+    {
+        "timestamp": 1797664986.6873567,
+        "topic": "San Francisco Earthquake"
     }
 ]
