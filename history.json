@@ -1,9 +1,5 @@
 [
     {
-        "timestamp": 1789855924.4722385,
-        "topic": "Hammurabi's Code Enacted"
-    },
-    {
         "timestamp": 1789873522.0718763,
         "topic": "Minoan Thera Eruption"
     },
@@ -1266,5 +1262,9 @@
     {
         "timestamp": 1797629494.3453405,
         "topic": "Assassination of Swedish King"
+    },
+    {
+        "timestamp": 1797641990.7570329,
+        "topic": "Assassination of Mahatma Gandhi"
     }
 ]
