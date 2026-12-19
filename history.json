@@ -1,13 +1,5 @@
 [
     {
-        "timestamp": 1789912481.4682467,
-        "topic": "Laoco\u00f6n Group Rediscovery"
-    },
-    {
-        "timestamp": 1789924531.9670248,
-        "topic": "Panama Canal Opens"
-    },
-    {
         "timestamp": 1789935218.6954877,
         "topic": "Western Roman Empire Falls"
     },
@@ -1265,6 +1257,10 @@
     },
     {
         "timestamp": 1797688080.223694,
+        "topic": "Assassination of Swedish King"
+    },
+    {
+        "timestamp": 1797703309.8326695,
         "topic": "Assassination of Swedish King"
     }
 ]
