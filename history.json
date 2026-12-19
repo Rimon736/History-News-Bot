@@ -1,9 +1,5 @@
 [
     {
-        "timestamp": 1789935218.6954877,
-        "topic": "Western Roman Empire Falls"
-    },
-    {
         "timestamp": 1789948127.5284646,
         "topic": "Edison Unveils Light Bulb"
     },
@@ -1261,6 +1257,10 @@
     },
     {
         "timestamp": 1797703309.8326695,
+        "topic": "Assassination of Swedish King"
+    },
+    {
+        "timestamp": 1797720261.1437619,
         "topic": "Assassination of Swedish King"
     }
 ]
