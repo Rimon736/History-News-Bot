@@ -1,9 +1,5 @@
 [
     {
-        "timestamp": 1789894841.987685,
-        "topic": "Battle of Kawanakajima"
-    },
-    {
         "timestamp": 1789912481.4682467,
         "topic": "Laoco\u00f6n Group Rediscovery"
     },
@@ -1266,5 +1262,9 @@
     {
         "timestamp": 1797664986.6873567,
         "topic": "San Francisco Earthquake"
+    },
+    {
+        "timestamp": 1797688080.223694,
+        "topic": "Assassination of Swedish King"
     }
 ]
