@@ -1,13 +1,5 @@
 [
     {
-        "timestamp": 1789948127.5284646,
-        "topic": "Edison Unveils Light Bulb"
-    },
-    {
-        "timestamp": 1789959761.3178165,
-        "topic": "S\u00fcleymaniye Mosque Completion"
-    },
-    {
         "timestamp": 1789983178.925411,
         "topic": "Northwest Passage Conquered"
     },
@@ -1262,5 +1254,9 @@
     {
         "timestamp": 1797720261.1437619,
         "topic": "Assassination of Swedish King"
+    },
+    {
+        "timestamp": 1797737203.6598828,
+        "topic": "Magellan's Circumnavigation Completes"
     }
 ]
