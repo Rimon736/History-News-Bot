@@ -1,9 +1,5 @@
 [
     {
-        "timestamp": 1790007016.7843854,
-        "topic": "Founding of Rome"
-    },
-    {
         "timestamp": 1790026687.9898326,
         "topic": "Telephone Patented"
     },
@@ -1262,5 +1258,9 @@
     {
         "timestamp": 1797780689.5811973,
         "topic": "Assassination of Julius Caesar"
+    },
+    {
+        "timestamp": 1797795930.2243493,
+        "topic": "Assassination of Swedish King"
     }
 ]
