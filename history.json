@@ -1,9 +1,5 @@
 [
     {
-        "timestamp": 1789983178.925411,
-        "topic": "Northwest Passage Conquered"
-    },
-    {
         "timestamp": 1790007016.7843854,
         "topic": "Founding of Rome"
     },
@@ -1258,5 +1254,9 @@
     {
         "timestamp": 1797737203.6598828,
         "topic": "Magellan's Circumnavigation Completes"
+    },
+    {
+        "timestamp": 1797760411.1561956,
+        "topic": "Assassination of Abraham Lincoln"
     }
 ]
