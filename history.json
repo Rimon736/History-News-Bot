@@ -1,9 +1,5 @@
 [
     {
-        "timestamp": 1790174265.976063,
-        "topic": "Pantheon Completion"
-    },
-    {
         "timestamp": 1790191539.7699842,
         "topic": "Descartes' Method Published"
     },
@@ -1246,5 +1242,9 @@
     {
         "timestamp": 1797937109.3841932,
         "topic": "Assassination of Swedish King"
+    },
+    {
+        "timestamp": 1797964873.4491549,
+        "topic": "Assassination of Julius Caesar"
     }
 ]
