@@ -1,21 +1,5 @@
 [
     {
-        "timestamp": 1790082175.75729,
-        "topic": "Viking America Landing"
-    },
-    {
-        "timestamp": 1790099649.9133596,
-        "topic": "Edict of Milan Proclaimed"
-    },
-    {
-        "timestamp": 1790110202.841515,
-        "topic": "Eiffel Tower Completion"
-    },
-    {
-        "timestamp": 1790121510.704984,
-        "topic": "Founding Yuan Dynasty"
-    },
-    {
         "timestamp": 1790135397.180497,
         "topic": "Bastille Stormed"
     },
@@ -1262,5 +1246,9 @@
     {
         "timestamp": 1797852550.3993254,
         "topic": "The Great London Fire"
+    },
+    {
+        "timestamp": 1797908362.7580938,
+        "topic": "Assassination of Swedish King"
     }
 ]
