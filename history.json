@@ -1,13 +1,5 @@
 [
     {
-        "timestamp": 1790191539.7699842,
-        "topic": "Descartes' Method Published"
-    },
-    {
-        "timestamp": 1790203159.2164848,
-        "topic": "Fibonacci Introduces Numerals"
-    },
-    {
         "timestamp": 1790218388.7193856,
         "topic": "Visigothic Sack of Rome"
     },
@@ -1246,5 +1238,9 @@
     {
         "timestamp": 1797964873.4491549,
         "topic": "Assassination of Julius Caesar"
+    },
+    {
+        "timestamp": 1797984465.6118987,
+        "topic": "Assassination of Thomas Becket"
     }
 ]
