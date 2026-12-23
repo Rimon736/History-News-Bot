@@ -1,9 +1,5 @@
 [
     {
-        "timestamp": 1790218388.7193856,
-        "topic": "Visigothic Sack of Rome"
-    },
-    {
         "timestamp": 1790240291.6588306,
         "topic": "Venus Transit Observed"
     },
@@ -1242,5 +1238,9 @@
     {
         "timestamp": 1797984465.6118987,
         "topic": "Assassination of Thomas Becket"
+    },
+    {
+        "timestamp": 1798013686.4802816,
+        "topic": "The Great Smog"
     }
 ]
