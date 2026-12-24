@@ -1,9 +1,5 @@
 [
     {
-        "timestamp": 1790328046.195212,
-        "topic": "Alexander's Decisive Victory"
-    },
-    {
         "timestamp": 1790348242.3228297,
         "topic": "Golden Gate Bridge Opens"
     },
@@ -1233,6 +1229,10 @@
     },
     {
         "timestamp": 1798087317.7357187,
+        "topic": "Assassination of Swedish King"
+    },
+    {
+        "timestamp": 1798117719.9608948,
         "topic": "Assassination of Swedish King"
     }
 ]
