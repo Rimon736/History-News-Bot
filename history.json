@@ -1,9 +1,5 @@
 [
     {
-        "timestamp": 1790348242.3228297,
-        "topic": "Golden Gate Bridge Opens"
-    },
-    {
         "timestamp": 1790365671.3080604,
         "topic": "Vesalius Anatomy Landmark"
     },
@@ -1234,5 +1230,9 @@
     {
         "timestamp": 1798117719.9608948,
         "topic": "Assassination of Swedish King"
+    },
+    {
+        "timestamp": 1798141532.7911053,
+        "topic": "Volcanic Eruption Krakatoa"
     }
 ]
