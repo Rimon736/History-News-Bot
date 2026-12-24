@@ -1,13 +1,5 @@
 [
     {
-        "timestamp": 1790365671.3080604,
-        "topic": "Vesalius Anatomy Landmark"
-    },
-    {
-        "timestamp": 1790377328.6300113,
-        "topic": "White Ship Disaster"
-    },
-    {
         "timestamp": 1790392409.4822788,
         "topic": "Matterhorn First Ascent"
     },
@@ -1234,5 +1226,9 @@
     {
         "timestamp": 1798141532.7911053,
         "topic": "Volcanic Eruption Krakatoa"
+    },
+    {
+        "timestamp": 1798156382.4465642,
+        "topic": "Assassination of Gustav III"
     }
 ]
