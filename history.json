@@ -1,13 +1,5 @@
 [
     {
-        "timestamp": 1790431323.4508524,
-        "topic": "Battle of Tours Decisive"
-    },
-    {
-        "timestamp": 1790449040.5510786,
-        "topic": "Great Plague London Outbreak"
-    },
-    {
         "timestamp": 1790461194.106905,
         "topic": "First Heart Transplant"
     },
@@ -1229,6 +1221,10 @@
     },
     {
         "timestamp": 1798203531.9866967,
+        "topic": "Assassination of Julius Caesar"
+    },
+    {
+        "timestamp": 1798227141.7696705,
         "topic": "Assassination of Julius Caesar"
     }
 ]
