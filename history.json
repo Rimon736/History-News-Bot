@@ -1,9 +1,5 @@
 [
     {
-        "timestamp": 1790392409.4822788,
-        "topic": "Matterhorn First Ascent"
-    },
-    {
         "timestamp": 1790413300.0739534,
         "topic": "Treaty of Westphalia"
     },
@@ -1230,5 +1226,9 @@
     {
         "timestamp": 1798156382.4465642,
         "topic": "Assassination of Gustav III"
+    },
+    {
+        "timestamp": 1798172637.6871061,
+        "topic": "Assassination of Alexander II"
     }
 ]
