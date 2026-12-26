@@ -1,9 +1,5 @@
 [
     {
-        "timestamp": 1790521108.193354,
-        "topic": "Meiji Imperial Restoration"
-    },
-    {
         "timestamp": 1790537345.3882258,
         "topic": "Battle of Marathon"
     },
@@ -1226,5 +1222,9 @@
     {
         "timestamp": 1798287621.8494759,
         "topic": "Assassination of Swedish King"
+    },
+    {
+        "timestamp": 1798310217.1997015,
+        "topic": "Fall of the Bastille"
     }
 ]
