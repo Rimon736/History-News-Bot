@@ -1,13 +1,5 @@
 [
     {
-        "timestamp": 1790537345.3882258,
-        "topic": "Battle of Marathon"
-    },
-    {
-        "timestamp": 1790549185.8702126,
-        "topic": "Discovery of Insulin"
-    },
-    {
         "timestamp": 1790565507.2439368,
         "topic": "Chrysler Building Completion"
     },
@@ -1226,5 +1218,9 @@
     {
         "timestamp": 1798310217.1997015,
         "topic": "Fall of the Bastille"
+    },
+    {
+        "timestamp": 1798327260.1578937,
+        "topic": "Assassination of Swedish King"
     }
 ]
