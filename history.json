@@ -1,9 +1,5 @@
 [
     {
-        "timestamp": 1790479262.414597,
-        "topic": "World War II Concludes"
-    },
-    {
         "timestamp": 1790502414.0633178,
         "topic": "Sputnik 1 Launched"
     },
@@ -1226,5 +1222,9 @@
     {
         "timestamp": 1798242024.2411342,
         "topic": "The Great Plague of London"
+    },
+    {
+        "timestamp": 1798258936.6040678,
+        "topic": "Assassination of Julius Caesar"
     }
 ]
