@@ -1,9 +1,5 @@
 [
     {
-        "timestamp": 1790502414.0633178,
-        "topic": "Sputnik 1 Launched"
-    },
-    {
         "timestamp": 1790521108.193354,
         "topic": "Meiji Imperial Restoration"
     },
@@ -1226,5 +1222,9 @@
     {
         "timestamp": 1798258936.6040678,
         "topic": "Assassination of Julius Caesar"
+    },
+    {
+        "timestamp": 1798287621.8494759,
+        "topic": "Assassination of Swedish King"
     }
 ]
