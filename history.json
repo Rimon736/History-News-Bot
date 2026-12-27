@@ -1,9 +1,5 @@
 [
     {
-        "timestamp": 1790565507.2439368,
-        "topic": "Chrysler Building Completion"
-    },
-    {
         "timestamp": 1790591267.1039307,
         "topic": "First Blood Transfusion"
     },
@@ -1222,5 +1218,9 @@
     {
         "timestamp": 1798327260.1578937,
         "topic": "Assassination of Swedish King"
+    },
+    {
+        "timestamp": 1798344024.7583191,
+        "topic": "Assassination of Isoroku Yamamoto"
     }
 ]
