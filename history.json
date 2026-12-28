@@ -1,9 +1,5 @@
 [
     {
-        "timestamp": 1790668155.0867822,
-        "topic": "Colosseum Construction Begins"
-    },
-    {
         "timestamp": 1790692437.4083948,
         "topic": "X-ray Discovery"
     },
@@ -1230,5 +1226,9 @@
     {
         "timestamp": 1798422935.9408193,
         "topic": "Assassination of William the Silent"
+    },
+    {
+        "timestamp": 1798449385.9659946,
+        "topic": "Assassination of Thomas Becket"
     }
 ]
