@@ -1,9 +1,5 @@
 [
     {
-        "timestamp": 1790729992.8048406,
-        "topic": "Battle of Gettysburg"
-    },
-    {
         "timestamp": 1790754734.0422177,
         "topic": "Spanish Inquisition Established"
     },
@@ -1226,5 +1222,9 @@
     {
         "timestamp": 1798490117.3203232,
         "topic": "Assassination of Julius Caesar"
+    },
+    {
+        "timestamp": 1798517211.1772096,
+        "topic": "The Great Smog of London"
     }
 ]
