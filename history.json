@@ -1,9 +1,5 @@
 [
     {
-        "timestamp": 1790893014.4758527,
-        "topic": "Battleship Bismarck Sinks"
-    },
-    {
         "timestamp": 1790912853.8453808,
         "topic": "Pearl Harbor Attack"
     },
@@ -1222,5 +1218,9 @@
     {
         "timestamp": 1798657153.4870107,
         "topic": "Assassination of Benazir Bhutto"
+    },
+    {
+        "timestamp": 1798678336.2791035,
+        "topic": "Mount Vesuvius Eruption"
     }
 ]
