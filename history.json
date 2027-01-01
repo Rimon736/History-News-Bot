@@ -1,13 +1,5 @@
 [
     {
-        "timestamp": 1791012667.5017328,
-        "topic": "Porcelain Invention China"
-    },
-    {
-        "timestamp": 1791032390.374005,
-        "topic": "Elizabeth I's Coronation"
-    },
-    {
         "timestamp": 1791049445.4885204,
         "topic": "Gutenberg's Printing Press"
     },
@@ -1218,5 +1210,9 @@
     {
         "timestamp": 1798780034.9603646,
         "topic": "Wright Brothers Flight"
+    },
+    {
+        "timestamp": 1798813566.9033916,
+        "topic": "The Great Blizzard of 1888"
     }
 ]
