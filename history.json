@@ -1,9 +1,5 @@
 [
     {
-        "timestamp": 1791099760.733853,
-        "topic": "Alexander's Gaugamela Victory"
-    },
-    {
         "timestamp": 1791121147.6542625,
         "topic": "Stonehenge Construction Initiated"
     },
@@ -1210,5 +1206,9 @@
     {
         "timestamp": 1798856686.5445254,
         "topic": "Sinking of RMS Lusitania"
+    },
+    {
+        "timestamp": 1798887797.4100473,
+        "topic": "Assassination of Thomas Becket"
     }
 ]
