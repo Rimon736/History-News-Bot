@@ -1,9 +1,5 @@
 [
     {
-        "timestamp": 1791073231.5827096,
-        "topic": "D-Day Landings"
-    },
-    {
         "timestamp": 1791099760.733853,
         "topic": "Alexander's Gaugamela Victory"
     },
@@ -1210,5 +1206,9 @@
     {
         "timestamp": 1798840587.4706783,
         "topic": "Sack of Rome 410"
+    },
+    {
+        "timestamp": 1798856686.5445254,
+        "topic": "Sinking of RMS Lusitania"
     }
 ]
