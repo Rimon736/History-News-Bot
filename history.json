@@ -1,9 +1,5 @@
 [
     {
-        "timestamp": 1791121147.6542625,
-        "topic": "Stonehenge Construction Initiated"
-    },
-    {
         "timestamp": 1791136661.1890268,
         "topic": "Copernicus's Heliocentric Model"
     },
@@ -1210,5 +1206,9 @@
     {
         "timestamp": 1798887797.4100473,
         "topic": "Assassination of Thomas Becket"
+    },
+    {
+        "timestamp": 1798912275.9842353,
+        "topic": "First Olympic Games"
     }
 ]
